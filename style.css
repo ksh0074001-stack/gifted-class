@@ -1,0 +1,30 @@
+:root{--main:#e8792b;--dark:#3b2a1a;--bg:#fff8ef;--card:#fff;--ok:#2e8b57;--no:#c0392b}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",sans-serif;background:var(--bg);color:var(--dark);line-height:1.7;font-size:18px}
+header{background:var(--main);color:#fff;padding:28px 20px;text-align:center}
+header h1{margin:0;font-size:2rem}
+header p{margin:6px 0 0;opacity:.95}
+header a{color:#fff}
+main{max-width:860px;margin:0 auto;padding:24px 16px 60px}
+.card{background:var(--card);border-radius:16px;box-shadow:0 2px 10px rgba(0,0,0,.08);padding:22px;margin:18px 0}
+.lesson-link{display:flex;gap:18px;align-items:center;text-decoration:none;color:inherit}
+.lesson-link img{width:200px;border-radius:12px;flex-shrink:0}
+.lesson-link h2{margin:0 0 6px;color:var(--main)}
+.badge{display:inline-block;background:#ffe3cc;color:#a24d10;border-radius:999px;padding:2px 12px;font-size:.85rem}
+.soon{opacity:.55}
+video{width:100%;border-radius:12px;background:#000}
+h2.sec{border-left:6px solid var(--main);padding-left:12px}
+.q{margin:22px 0}
+.q h3{margin:0 0 10px;font-size:1.1rem}
+.opts button{display:block;width:100%;text-align:left;margin:8px 0;padding:12px 16px;font-size:1rem;border:2px solid #f0d2b8;background:#fffdf9;border-radius:12px;cursor:pointer}
+.opts button:hover{border-color:var(--main)}
+.opts button.right{background:#e3f5ea;border-color:var(--ok)}
+.opts button.wrong{background:#fde8e6;border-color:var(--no)}
+.fb{margin-top:8px;font-weight:bold;min-height:1.5em}
+.fb.right{color:var(--ok)}.fb.wrong{color:var(--no)}
+.think textarea{width:100%;min-height:90px;font-size:1rem;padding:10px;border-radius:10px;border:2px solid #f0d2b8;font-family:inherit}
+.think .help{display:none;background:#fff4e6;border-radius:10px;padding:12px 16px;margin-top:10px}
+.btn{background:var(--main);color:#fff;border:0;border-radius:10px;padding:10px 18px;font-size:1rem;cursor:pointer;margin-top:8px}
+#score{font-size:1.2rem;font-weight:bold;text-align:center}
+footer{text-align:center;font-size:.85rem;color:#8a7a6a;padding:20px}
+@media(max-width:600px){.lesson-link{flex-direction:column;align-items:flex-start}.lesson-link img{width:100%}}
